@@ -1,0 +1,20 @@
+# Godot
+.godot/
+
+# IDE
+.vs/
+.idea/
+.vscode/
+.obsidian/
+
+# Visual Studio / .NET
+*.suo
+*.user
+*.csproj.user
+bin/
+obj/
+Properties/launchSettings.json
+
+# Builds
+build/
+export/

@@ -1,0 +1,48 @@
+[gd_scene format=3 uid="uid://bxrthnxuundfb"]
+
+[ext_resource type="Script" uid="uid://qlg0b78ubeye" path="res://Main.cs" id="1_0xm2m"]
+[ext_resource type="PackedScene" uid="uid://danhkpjy5pcp5" path="res://player.tscn" id="1_ig7tw"]
+[ext_resource type="PackedScene" uid="uid://dig7lbupykln1" path="res://mob.tscn" id="2_h2yge"]
+[ext_resource type="PackedScene" uid="uid://cmxgxpxllgk7f" path="res://hud.tscn" id="4_1bvp3"]
+
+[sub_resource type="Curve2D" id="Curve2D_0xm2m"]
+_data = {
+"points": PackedVector2Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1920, 0, 0, 0, 0, 0, 1920, 1080, 0, 0, 0, 0, 0, 1080, 0, 0, 0, 0, 0, 0)
+}
+point_count = 5
+
+[node name="Main" type="Node" unique_id=1082843288]
+script = ExtResource("1_0xm2m")
+MobScene = ExtResource("2_h2yge")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1875401594]
+offset_right = 1920.0
+offset_bottom = 1080.0
+color = Color(0, 0.33482334, 0.338953, 1)
+
+[node name="Player" parent="." unique_id=342110215 instance=ExtResource("1_ig7tw")]
+
+[node name="StartTimer" type="Timer" parent="." unique_id=1324122433]
+wait_time = 2.0
+one_shot = true
+
+[node name="ScoreTimer" type="Timer" parent="." unique_id=2037288526]
+
+[node name="MobTimer" type="Timer" parent="." unique_id=127964607]
+wait_time = 0.226
+
+[node name="StartPosition" type="Marker2D" parent="." unique_id=855726091]
+position = Vector2(804, 461)
+
+[node name="MobPath" type="Path2D" parent="." unique_id=547940439]
+curve = SubResource("Curve2D_0xm2m")
+
+[node name="MobSpawnLocation" type="PathFollow2D" parent="MobPath" unique_id=1116772916]
+
+[node name="HUD" parent="." unique_id=1190271407 instance=ExtResource("4_1bvp3")]
+
+[connection signal="Hit" from="Player" to="." method="GameOver"]
+[connection signal="timeout" from="StartTimer" to="." method="OnStartTimerTimeout"]
+[connection signal="timeout" from="ScoreTimer" to="." method="OnScoreTimerTimeout"]
+[connection signal="timeout" from="MobTimer" to="." method="OnMobTimerTimeout"]
+[connection signal="StartGame" from="HUD" to="." method="NewGame"]

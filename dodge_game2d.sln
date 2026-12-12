@@ -1,0 +1,19 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio 2012
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "dodge_game2d", "dodge_game2d.csproj", "{DB4E00A2-C705-4A0A-910E-2F472A0DA7E2}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+	Debug|Any CPU = Debug|Any CPU
+	ExportDebug|Any CPU = ExportDebug|Any CPU
+	ExportRelease|Any CPU = ExportRelease|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{DB4E00A2-C705-4A0A-910E-2F472A0DA7E2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DB4E00A2-C705-4A0A-910E-2F472A0DA7E2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DB4E00A2-C705-4A0A-910E-2F472A0DA7E2}.ExportDebug|Any CPU.ActiveCfg = ExportDebug|Any CPU
+		{DB4E00A2-C705-4A0A-910E-2F472A0DA7E2}.ExportDebug|Any CPU.Build.0 = ExportDebug|Any CPU
+		{DB4E00A2-C705-4A0A-910E-2F472A0DA7E2}.ExportRelease|Any CPU.ActiveCfg = ExportRelease|Any CPU
+		{DB4E00A2-C705-4A0A-910E-2F472A0DA7E2}.ExportRelease|Any CPU.Build.0 = ExportRelease|Any CPU
+	EndGlobalSection
+EndGlobal
